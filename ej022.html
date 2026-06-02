@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades CSS - Investigación</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        h2 { background-color: #333; color: white; padding: 5px 10px; }
+
+        /* border-top */
+        .ej-border-top {
+            border-top: 4px solid red;
+            padding: 10px;
+            background-color: #ddeeff;
+            width: 300px;
+            margin-bottom: 20px;
+        }
+        /* border-bottom */
+        .ej-border-bottom {
+            border-bottom: 4px dashed blue;
+            padding: 10px;
+            background-color: #ddeeff;
+            width: 300px;
+            margin-bottom: 20px;
+        }
+        /* margin */
+        .ej-margin {
+            margin: 30px;
+            background-color: #aaffaa;
+            padding: 10px;
+            border: 1px solid green;
+        }
+        /* padding */
+        .ej-padding {
+            padding: 30px;
+            background-color: #ffaaaa;
+            border: 1px solid red;
+            width: 200px;
+            margin-bottom: 20px;
+        }
+        /* vertical-align */
+        .ej-va table { border-collapse: collapse; width: 350px; }
+        .ej-va td { border: 1px solid #999; height: 70px; width: 33%; padding: 5px; font-size: 13px; }
+        .top    { vertical-align: top; }
+        .middle { vertical-align: middle; }
+        .bottom { vertical-align: bottom; }
+        /* text-indent */
+        .ej-indent {
+            text-indent: 50px;
+            border: 1px solid #aaa;
+            padding: 10px;
+            width: 350px;
+            margin-bottom: 20px;
+        }
+        /* text-wrap */
+        .ej-wrap {
+            width: 180px;
+            border: 1px solid #aaa;
+            padding: 10px;
+            text-wrap: balance;
+            margin-bottom: 20px;
+        }
+        /* text-stroke */
+        .ej-stroke {
+            font-size: 48px;
+            font-weight: bold;
+            color: white;
+            -webkit-text-stroke: 2px black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Propiedades CSS &mdash; Investigación (ej022)</h1>
+
+    <h2>border-top</h2>
+    <p>Aplica un borde únicamente en el lado superior del elemento.</p>
+    <div class="ej-border-top">Este div tiene borde rojo sólido de 4px solo arriba.</div>
+
+    <h2>border-bottom</h2>
+    <p>Aplica un borde únicamente en el lado inferior del elemento.</p>
+    <div class="ej-border-bottom">Este div tiene borde azul discontinuo de 4px solo abajo.</div>
+
+    <h2>margin</h2>
+    <p>Espacio exterior: separa el elemento de otros elementos vecinos.</p>
+    <div class="ej-margin">Este div tiene <code>margin: 30px</code> en todos sus lados.</div>
+
+    <h2>padding</h2>
+    <p>Espacio interior: separa el contenido del borde del elemento.</p>
+    <div class="ej-padding">Este div tiene <code>padding: 30px</code> en todos sus lados.</div>
+
+    <h2>vertical-align</h2>
+    <p>Controla la alineación vertical del contenido dentro de una celda.</p>
+    <div class="ej-va">
+        <table>
+            <tr>
+                <td class="top">top<br>Texto arriba</td>
+                <td class="middle">middle<br>Texto centro</td>
+                <td class="bottom">bottom<br>Texto abajo</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2>text-indent</h2>
+    <p>Agrega una sangría a la primera línea de un párrafo.</p>
+    <p class="ej-indent">Este párrafo tiene una sangría de 50px en la primera línea gracias a la propiedad text-indent. El resto del texto continúa sin sangría.</p>
+
+    <h2>text-wrap</h2>
+    <p>Controla cómo se distribuye el texto en las líneas disponibles.</p>
+    <p class="ej-wrap">Con <code>text-wrap: balance</code> el texto se distribuye de forma equilibrada entre las líneas.</p>
+
+    <h2>text-stroke (webkit)</h2>
+    <p>Agrega un contorno alrededor de las letras. Requiere prefijo <code>-webkit-</code>.</p>
+    <p class="ej-stroke">Texto con contorno</p>
+</body>
+</html>
